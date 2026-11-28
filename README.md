@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0389-find-the-difference](https://github.com/SaurabhSharma07849/DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/SaurabhSharma07849/DSA/tree/master/0392-is-subsequence) |
+| [0434-number-of-segments-in-a-string](https://github.com/SaurabhSharma07849/DSA/tree/master/0434-number-of-segments-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
