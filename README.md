@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/SaurabhSharma07849/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/SaurabhSharma07849/DSA/tree/master/1929-concatenation-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/SaurabhSharma07849/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2256-minimum-average-difference](https://github.com/SaurabhSharma07849/DSA/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +66,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/SaurabhSharma07849/DSA/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/SaurabhSharma07849/DSA/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
